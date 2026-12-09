@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- 雷赛 LTDMC.dll 绝大多数版本是 32 位的，所以必须锁 x86，否则运行会报"找不到 DLL/格式不正确" -->
+    <TargetFramework>net48</TargetFramework>
+    <Platforms>x86</Platforms>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+    <RootNamespace>LeisaiMotion1</RootNamespace>
+    <AssemblyName>LeisaiMotion1</AssemblyName>
+    <LangVersion>7.3</LangVersion>
+    <Deterministic>true</Deterministic>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+
+  <!-- net48 用 SDK 风格工程时必须手动引这三个程序集 -->
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+
+  <!-- 把雷赛的 LTDMC.dll 放到工程根目录后，自动复制到输出目录 -->
+  <ItemGroup>
+    <None Update="LTDMC.dll" Condition="Exists('LTDMC.dll')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\bin\x86\Debug\net48\LeisaiMotion1.exe.config
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\bin\x86\Debug\net48\LeisaiMotion1.exe
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\bin\x86\Debug\net48\LeisaiMotion1.pdb
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.csproj.AssemblyReference.cache
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.AssemblyInfoInputs.cache
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.AssemblyInfo.cs
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.csproj.CoreCompileInputs.cache
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.exe
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.pdb
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.Forms.MainForm.resources
+C:\Users\20660\Desktop\Trae_Test\LeisaiMotion1\LeisaiMotion1\obj\x86\Debug\net48\LeisaiMotion1.csproj.GenerateResource.cache
